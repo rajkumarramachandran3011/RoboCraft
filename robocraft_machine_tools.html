@@ -44,8 +44,8 @@ nav.scrolled{background:rgba(8,12,16,.97);border-bottom:1px solid rgba(0,229,255
 .mobile-menu a:hover{color:var(--cyan)}
 
 /* HERO */
-#hero{height:100vh;position:relative;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}
-.hero-bg{position:absolute;inset:0;background:url('https://images.unsplash.com/photo-1565116175951-5f8b17406f7a?w=1800&q=90') center/cover no-repeat;filter:brightness(.2) saturate(1.3)}
+#hero{min-height:100vh;padding:120px 0 40px;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:url('./cnc_floor.png') center/cover no-repeat;filter:brightness(.2) saturate(1.3)}
 .hero-overlay{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 35%,rgba(0,229,255,.07) 0%,transparent 60%),linear-gradient(180deg,transparent 40%,rgba(8,12,16,1) 100%)}
 .hero-grid{position:absolute;inset:0;overflow:hidden;opacity:.2}
 .hero-grid svg{width:100%;height:100%}
@@ -57,7 +57,7 @@ nav.scrolled{background:rgba(8,12,16,.97);border-bottom:1px solid rgba(0,229,255
 .corner.br{bottom:40px;right:40px;border-bottom-width:1.5px;border-right-width:1.5px}
 .particles{position:absolute;inset:0;overflow:hidden;pointer-events:none}
 .particle{position:absolute;width:2px;height:2px;background:var(--cyan);border-radius:50%;animation:floatUp linear infinite;opacity:0}
-.hero-content{position:relative;z-index:2;max-width:1000px;padding:0 24px}
+.hero-content{position:relative;z-index:2;max-width:1000px;padding:0 24px;margin:auto 0}
 .hero-badge{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(0,229,255,.25);padding:7px 18px;margin-bottom:28px;font-family:'Rajdhani',sans-serif;font-size:.72rem;font-weight:700;letter-spacing:4px;color:var(--cyan);text-transform:uppercase;opacity:0;animation:fadeUp .8s .2s forwards}
 .badge-dot{width:6px;height:6px;background:var(--cyan);border-radius:50%;animation:blink 1.5s infinite}
 .hero-name{font-family:'Orbitron',monospace;font-size:clamp(1.9rem,5.5vw,4.6rem);font-weight:900;line-height:1.0;letter-spacing:2px;margin-bottom:10px}
@@ -72,7 +72,7 @@ nav.scrolled{background:rgba(8,12,16,.97);border-bottom:1px solid rgba(0,229,255
 .btn-prime:hover::before{transform:translateX(150%) skewX(-20deg)}
 .btn-out{padding:13px 36px;background:transparent;color:var(--amber);font-family:'Rajdhani',sans-serif;font-size:.9rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;border:1px solid var(--amber);cursor:none;transition:all .3s;clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%)}
 .btn-out:hover{background:rgba(255,107,0,.1);box-shadow:0 0 24px rgba(255,107,0,.22)}
-.hero-stats{position:absolute;bottom:56px;left:50%;transform:translateX(-50%);display:flex;gap:48px;opacity:0;animation:fadeUp .8s 1.1s forwards;z-index:2;white-space:nowrap}
+.hero-stats{position:relative;display:flex;gap:48px;opacity:0;animation:fadeUp .8s 1.1s forwards;z-index:2;white-space:nowrap;justify-content:center;width:100%}
 .stat-item{text-align:center}
 .stat-num{font-family:'Orbitron',monospace;font-size:1.6rem;font-weight:700;color:var(--cyan);line-height:1}
 .stat-lbl{font-family:'Rajdhani',sans-serif;font-size:.68rem;font-weight:600;color:var(--muted);letter-spacing:3px;text-transform:uppercase;margin-top:4px}
@@ -414,7 +414,7 @@ footer{background:var(--dark);border-top:1px solid var(--border);padding:56px 64
 <section id="about">
   <div class="about-grid">
     <div class="about-img-wrap reveal">
-      <img class="about-img" src="https://images.unsplash.com/photo-1565116175951-5f8b17406f7a?w=900&q=90" alt="CNC Machining Floor — ROBOCRAFT">
+      <img class="about-img" src="./cnc_floor.png" alt="CNC Machining Floor — ROBOCRAFT">
       <div class="about-frame"></div>
       <div class="a-corner tl"></div><div class="a-corner tr"></div>
       <div class="a-corner bl"></div><div class="a-corner br"></div>
@@ -578,7 +578,7 @@ footer{background:var(--dark);border-top:1px solid var(--border);padding:56px 64
   </div>
   <div class="gallery-mosaic">
     <div class="g-item tall">
-      <img class="g-img" src="https://images.unsplash.com/photo-1565116175951-5f8b17406f7a?w=900&q=85" alt="CNC Machining Centre">
+      <img class="g-img" src="./cnc_centre.png" alt="CNC Machining Centre">
       <div class="g-ov"></div>
       <div class="g-content"><div class="g-tag">CNC Turning Centre</div><div class="g-title">Precision Turned Shafts &amp; Journals</div></div>
       <div class="g-line"></div>
